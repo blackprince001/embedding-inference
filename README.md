@@ -103,3 +103,7 @@ resp, err := client.Embed(ctx, &pb.EmbedRequest{
     Normalize: &[]bool{true}[0],
 })
 ```
+
+## Licence
+
+[MIT](LICENSE). Use it for anything, and keep the copyright line.
